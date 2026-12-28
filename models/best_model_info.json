@@ -1,0 +1,7 @@
+{
+  "selected_model_name": "MobileNetV2",
+  "model_path": "models/mobilenetv2_best.keras",
+  "preprocess_mode": "mobilenetv2",
+  "accuracy": 0.969065,
+  "macro_f1": 0.962831
+}

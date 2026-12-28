@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset, local database, and user uploads
+data/
+uploads/
+*.db
+*.sqlite3
+
+# Large temporary archives
+*.zip
+*.tar.gz
+
+# Redundant model checkpoints (keep models/mobilenetv2_best.keras for deployment)
+models/custom_cnn_best.keras
+models/mobilenetv2.keras
+
+# Secrets and environment variables
+.env
+.streamlit/secrets.toml
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/

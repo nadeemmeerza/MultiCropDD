@@ -1,0 +1,13 @@
+{
+  "model_path": "models/custom_cnn_best.keras",
+  "preprocess_mode": "rescale",
+  "total_test_images": 8146,
+  "total_misclassified": 915,
+  "accuracy": 0.887675,
+  "macro_precision": 0.847945,
+  "macro_recall": 0.894485,
+  "macro_f1": 0.860947,
+  "weighted_precision": 0.89945,
+  "weighted_recall": 0.887675,
+  "weighted_f1": 0.888775
+}

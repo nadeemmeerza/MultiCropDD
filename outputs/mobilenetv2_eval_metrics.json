@@ -1,0 +1,13 @@
+{
+  "model_path": "models/mobilenetv2_best.keras",
+  "preprocess_mode": "mobilenetv2",
+  "total_test_images": 8146,
+  "total_misclassified": 252,
+  "accuracy": 0.969065,
+  "macro_precision": 0.965634,
+  "macro_recall": 0.962142,
+  "macro_f1": 0.962831,
+  "weighted_precision": 0.970281,
+  "weighted_recall": 0.969065,
+  "weighted_f1": 0.969118
+}
