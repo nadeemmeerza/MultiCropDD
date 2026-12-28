@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, UnidentifiedImageError
 import tensorflow as tf
 
-from src.data_exploration import parse_class_label
+from src.utils import parse_class_label
 from src.data_preprocessing import IMAGE_SIZE
 
 ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}

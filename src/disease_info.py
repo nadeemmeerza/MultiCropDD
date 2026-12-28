@@ -9,7 +9,7 @@ Note: Does not prescribe pesticide dosages or chemical treatments.
 AI predictions are not a substitute for professional agricultural diagnosis.
 """
 
-from src.data_exploration import parse_class_label
+from src.utils import parse_class_label
 
 # Condition-level knowledge base keyed by condition/disease keyword
 CONDITION_KNOWLEDGE = {

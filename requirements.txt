@@ -1,8 +1,8 @@
 # Core Deep Learning framework (CPU on Windows, GPU on Google Colab)
 tensorflow>=2.18.0
 
-# Image Processing
-opencv-python>=4.10.0
+# Image Processing (headless build works on both Windows and Linux cloud containers)
+opencv-python-headless>=4.10.0
 pillow>=10.4.0
 
 # Data Analysis & Visualisation

@@ -18,6 +18,8 @@ import matplotlib.pyplot as plt
 import pandas as pd
 from PIL import Image, UnidentifiedImageError
 
+from src.utils import parse_class_label
+
 # Supported image file extensions (case-insensitive)
 SUPPORTED_EXTENSIONS = (".jpg", ".jpeg", ".png", ".bmp", ".webp")
 
@@ -75,27 +77,6 @@ def is_image_valid(image_path):
 
     except (UnidentifiedImageError, OSError, SyntaxError, ValueError) as error:
         return False, None, None, None, str(error)
-
-
-def parse_class_label(class_name):
-    """
-    Split a PlantVillage folder name into crop name and disease/healthy status.
-
-    PlantVillage folders typically use the format 'Crop___Condition'.
-
-    Args:
-        class_name: Subdirectory name representing a class.
-
-    Returns:
-        Tuple of (crop_name, condition, is_healthy).
-    """
-    if "___" in class_name:
-        crop, condition = class_name.split("___", 1)
-    else:
-        crop, condition = class_name, "Unknown"
-
-    is_healthy = "healthy" in condition.lower()
-    return crop.replace("_", " "), condition.replace("_", " "), is_healthy
 
 
 def explore_dataset(data_dir, output_dir="outputs"):
