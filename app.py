@@ -315,7 +315,7 @@ def main():
     init_session_state()
 
     with st.sidebar:
-        st.header("🌿 MultiCropDD")
+        st.header("🌿 MultiCrop Doctor")
 
         # Bilingual toggle
         lang_choice = st.selectbox(

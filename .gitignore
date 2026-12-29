@@ -18,6 +18,9 @@ uploads/
 *.zip
 *.tar.gz
 
+# Local documentation & report drafts
+docs/
+
 # Redundant model checkpoints (keep models/mobilenetv2_best.keras for deployment)
 models/custom_cnn_best.keras
 models/mobilenetv2.keras
